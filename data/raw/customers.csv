@@ -1,0 +1,122 @@
+customer_id,name,email,region,signup_date
+1000, Aadhya Sharma ,,,invalid_date
+1001,Priya Nair,priya.nair@yahoo.co.in,South,2023-02-22
+1002,Advik Das,advik.das@gmail.com,North,2023-04-08
+1003,Sunil Sharma,sunil.sharma@hotmail.com,South,2023-11-23
+1004,Manish Nair,manish.nair@outlook.com,Central,2023-01-25
+1005,Ishaan Das,ishaan.das@rediffmail.com,East,2023-04-25
+1006,Meera Kumar,meera.kumar@gmail.com,West,2023-06-28
+1007,Arjun Joshi,arjunjoshigmail.com,West,2023-02-13
+1008,Advik Malhotra,advik.malhotra@protonmail.com,Central - Nagpur,2023-10-07
+1009,Diya Verma,diya.verma@protonmail.com,South,2023-05-03
+1010,Shaurya Kumar,,West,2023-08-21
+1011,Neha Reddy,neha.reddy@rediffmail.com,East,2023-11-09
+1012,Diya Reddy,diya.reddy@hotmail.com,,2023-12-08
+1013,Ishaan Menon,ishaan.menon@outlook.com,East,2023-12-18
+1014,Shaurya Mehta,shauryamehtagmail.com,South,2023-01-26
+1015, Raj Rao,.raj.rao@rediffmail.com,North,2023-10-23
+1016,Raj Gupta,raj.gupta@protonmail.com,West - Surat,2023-11-15
+1017,Pranav Joshi,pranav.joshi@yahoo.co.in,South,2023-09-18
+1018,Sanya Das,sanya.das@hotmail.com,West,invalid_date
+1019,Shaurya Singh,shaurya.singh@hotmail.com,West,2023-01-28
+1005,Aadhya Singh,,South,2023-11-14
+1021,Diya Rao,diyaraooutlook.com,Central,2023-09-09
+1022,Aarav Kumar,aarav.kumar@protonmail.com,Central,2023-11-11
+1023,Aadhya Malhotra,aadhya.malhotra@outlook.com,South,2023-01-24
+1024,Sanya Reddy,sanya.reddy@hotmail.com,,2023-02-28
+1025,Sneha Gupta,sneha.gupta@yahoo.co.in,East,2023-15-45
+1026,Geeta Sharma,geeta.sharma@hotmail.com,East,2023-01-04
+1027,Neha Malhotra,neha.malhotra@yahoo.co.in,North,2023-10-03
+1028,Advik Iyer,advikiyergmail.com,Central,2023-03-22
+1029,Ankit Reddy,ankit.reddy@rediffmail.com,Central,2023-07-07
+1030, Ayaan Malhotra ,,West,2023-11-12
+1031,Rakesh Menon,rakesh.menon@gmail.com,South,2023-02-11
+1032,Vihaan Nair,vihaan.nair@hotmail.com,South - Bangalore,2023-02-23
+1033,Ananya Nair,ananya.nair@gmail.com,North,2023-06-03
+1034,Sunil Nair,sunil.nair@rediffmail.com,West,2023-09-05
+1035,Ankit Nair,ankitnairoutlook.com,West,2023-02-04
+1036,Divya Choudhary,divya.choudhary@outlook.com,,invalid_date
+1037,Manish Menon,manish.menon@protonmail.com,North,2023-11-21
+1038,Kabir Verma,kabir.verma@outlook.com,East,2023-04-07
+1039,Ayaan Menon,ayaan.menon@yahoo.co.in,West,2023-05-15
+1005,Tanvi Patel,,West - Goa,2023-09-04
+1041,Ananya Sharma,ananya.sharma@gmail.com,South,2023-07-16
+1042,Ankit Gupta,ankitguptaoutlook.com,North,2023-07-01
+1043,Vikram Joshi,vikram.joshi@outlook.com,East,2023-12-24
+1044,Kavita Singh,kavita.singh@yahoo.co.in,East,2023-01-19
+1045, Ananya Mehta,.ananya.mehta@gmail.com,North,2023-08-17
+1046,Geeta Reddy,geeta.reddy@gmail.com,Central,2023-03-03
+1047,Diya Nair,diya.nair@outlook.com,North,2023-04-19
+1048,Vivaan Patel,vivaan.patel@outlook.com,,2023-11-19
+1049,Geeta Mehta,geetamehtarediffmail.com,South,2023-12-11
+1050,Tanvi Joshi,,West,2023-15-45
+1051,Sneha Menon,sneha.menon@rediffmail.com,North,2023-08-20
+1052,Kabir Patel,kabir.patel@hotmail.com,South,2023-05-05
+1053,Arjun Patel,arjun.patel@yahoo.co.in,East,2023-03-15
+1054,Sneha Sharma,sneha.sharma@protonmail.com,Central,invalid_date
+1055,Kabir Singh,kabir.singh@rediffmail.com,North,2023-12-18
+1056,Pranav Joshi,pranavjoshirediffmail.com,Central - Indore,2023-12-11
+1057,Krishna Joshi,krishna.joshi@hotmail.com,West,2023-01-03
+1058,Divya Joshi,divya.joshi@gmail.com,North,2023-03-21
+1059,Sanya Reddy,sanya.reddy@protonmail.com,West,2023-12-14
+1005, Aarav Kumar ,,,2023-02-23
+1061,Pranav Verma,pranav.verma@rediffmail.com,Central,2023-03-14
+1062,Sai Verma,sai.verma@rediffmail.com,East,2023-06-07
+1063,Tanvi Kumar,tanvikumarrediffmail.com,Central,2023-10-24
+1064,Pranav Nair,pranav.nair@yahoo.co.in,South - Coimbatore,2023-01-06
+1065,Meera Das,meera.das@protonmail.com,South,2023-03-26
+1066,Kabir Rao,kabir.rao@gmail.com,West,2023-04-27
+1067,Swati Choudhary,swati.choudhary@rediffmail.com,South,2023-01-22
+1068,Ayaan Rao,ayaan.rao@rediffmail.com,East,2023-05-12
+1069,Sunil Rao,sunil.rao@protonmail.com,Central,2023-01-04
+1070,Sanya Reddy,,Central,2023-01-04
+1071,Divya Choudhary,divya.choudhary@protonmail.com,East,2023-10-17
+1072,Aadhya Rao,aadhya.rao@hotmail.com,,invalid_date
+1073,Ayaan Joshi,ayaan.joshi@gmail.com,West,2023-09-26
+1074,Ayaan Choudhary,ayaan.choudhary@outlook.com,North,2023-06-20
+1075, Raj Kumar,.raj.kumar@protonmail.com,East,2023-15-45
+1076,Sneha Das,sneha.das@rediffmail.com,West,2023-05-18
+1077,Sai Gupta,saiguptaoutlook.com,West,2023-12-06
+1078,Sneha Rao,sneha.rao@hotmail.com,North,2023-05-07
+1079,Divya Mehta,divya.mehta@outlook.com,West,2023-11-07
+1005,Sunil Iyer,,South - Mysore,2023-02-10
+1081,Sunil Mehta,sunil.mehta@gmail.com,South,2023-05-08
+1082,Ayaan Singh,ayaan.singh@gmail.com,North,2023-08-20
+1083,Diya Menon,diya.menon@outlook.com,Central,2023-12-23
+1084,Vikram Iyer,vikramiyeroutlook.com,,2023-04-05
+1085,Aarav Kumar,aarav.kumar@outlook.com,South,2023-12-17
+1086,Swati Verma,swati.verma@hotmail.com,South,2023-02-15
+1087,Sai Menon,sai.menon@protonmail.com,Central,2023-10-11
+1088,Rakesh Das,rakesh.das@hotmail.com,West - Pune,2023-12-28
+1089,Ankit Menon,ankit.menon@rediffmail.com,South,2023-11-09
+1090, Geeta Iyer ,,South,invalid_date
+1091,Rakesh Patel,rakeshpatelprotonmail.com,East,2023-05-11
+1092,Raj Patel,raj.patel@yahoo.co.in,South,2023-07-23
+1093,Pranav Gupta,pranav.gupta@gmail.com,West,2023-06-18
+1094,Swati Das,swati.das@gmail.com,South,2023-07-13
+1095,Vihaan Rao,vihaan.rao@outlook.com,North,2023-05-25
+1096,Vikram Das,vikram.das@hotmail.com,,2023-12-24
+1097,Shaurya Iyer,shaurya.iyer@yahoo.co.in,East,2023-08-01
+1098,Vikram Mehta,vikrammehtaprotonmail.com,West,2023-03-27
+1099,Swati Singh,swati.singh@hotmail.com,Central,2023-07-19
+1005,Vihaan Patel,,West,2023-15-45
+1101,Swati Reddy,swati.reddy@gmail.com,East,2023-06-07
+1102,Swati Mehta,swati.mehta@rediffmail.com,West,2023-07-09
+1103,Advik Iyer,advik.iyer@gmail.com,Central,2023-06-08
+1104,Diya Verma,diya.verma@gmail.com,South - Chennai,2023-01-20
+1105, Pranav Nair,pranavnairyahoo.co.in,West,2023-02-19
+1106,Krishna Menon,krishna.menon@protonmail.com,East,2023-03-20
+1107,Aadhya Reddy,aadhya.reddy@rediffmail.com,North,2023-01-10
+1108,Vikram Rao,vikram.rao@protonmail.com,,invalid_date
+1109,Ayaan Patel,ayaan.patel@hotmail.com,South,2023-12-25
+1110,Sneha Kumar,,Central,2023-06-18
+1111,Divya Choudhary,divya.choudhary@gmail.com,Central,2023-01-28
+1112,Manish Iyer,manishiyergmail.com,West - Ahmedabad,2023-11-27
+1113,Swati Singh,swati.singh@outlook.com,South,2023-09-21
+1114,Priya Iyer,priya.iyer@outlook.com,West,2023-12-19
+1115,Priya Mehta,priya.mehta@yahoo.co.in,North,2023-08-08
+1116,Swati Rao,swati.rao@rediffmail.com,North,2023-06-06
+1117,Kavita Gupta,kavita.gupta@rediffmail.com,East,2023-05-20
+1118,Priya Sharma,priya.sharma@hotmail.com,South,2023-04-24
+1119,Manish Iyer,manishiyerhotmail.com,South,2023-08-21
+1005,Ishaan Das,ishaan.das@rediffmail.com,East,2023-04-25

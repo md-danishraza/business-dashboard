@@ -1,0 +1,162 @@
+order_id,customer_id,product,amount,order_date,status,delivery_city
+,99999.0,Non-existent Product,,16/12/2024,DONE FINISHED,
+10001.0,1002.0,OnePlus 11R,14782.36,2024-07-23,refunded,Lucknow
+10002.0,1084.0,Noise Smart Band,18514.12,2024-09-17,PROCESSING,Bhopal
+10003.0,1095.0,Fastrack Watch,16606.49,2024-12-15,DONE,Lucknow
+10004.0,1032.0,Cotton Saree,6120.73,2024-04-11,pending,Kolkata
+10005.0,1024.0,iPad Air,36956.37,05-24-2024,DONE,Hyderabad
+10006.0,1024.0,Leather Juttis,11451.41,2024-03-10,completed,Chennai
+10007.0,1035.0,Samsung Galaxy S23,48717.32,2024-09-10,FINISHED,Surat
+10008.0,1013.0,iPhone 14,28745.8,2024-15-35,delivered,Surat
+10009.0,1056.0,Brass Pooja Thali,,2024-03-02,DONE,Surat
+10010.0,1014.0,OnePlus 11R,20095.3,02-19-2024,completed,
+10011.0,1019.0,Non-existent Product,7544.96,2024-10-10,pending,Jaipur
+10012.0,1015.0,Fastrack Watch,38245.73,2024-10-20,,Jaipur
+10013.0,99999.0,Bean Bag,26176.37,2024-08-15,DONE,Bhopal
+10014.0,1039.0,Noise Smart Band,-3143.033873253528,2024-10-24,DONE,Pune
+10015.0,1005.0,iPad Air,13305.84,06/02/2024,refunded,Kolkata
+10016.0,1070.0,OnePlus 11R,7910.98,2024-15-35,shipped,Vadodara
+,1088.0,Boat Bassheads 225,23548.63,2024-01-08,DONE,Lucknow
+10018.0,1089.0,Fortune Oil 1L,,2024-02-22,refunded,Ahmedabad
+10019.0,,Mivi Sunglasses,29530.5,2024-04-14,pending,Jaipur
+10020.0,1082.0,Dell XPS 15,0.0,05-27-2024,canceled,
+10021.0,1009.0,Samsung Galaxy S23,8379.55,2024-05-20,CMPLT,Vadodara
+10022.0,1015.0,Non-existent Product,23488.03,2024-05-23,shipped,Ahmedabad
+10023.0,1064.0,Fastrack Watch,24740.38,2024-02-20,completed,Bhopal
+10024.0,1094.0,Brass Pooja Thali,30225.31,2024-15-35,,Mumbai
+10025.0,1011.0,Cotton Saree,48099.36,10-19-2024,completed,Ahmedabad
+10026.0,99999.0,Noise Smart Band,2107.56,2024-03-16,delivered,Ahmedabad
+10027.0,1023.0,Noise Smart Band,,2024-07-21,delivered,Bangalore
+10028.0,1005.0,Wooden Dhol,-2100.905657807075,2024-06-22,DONE,Kolkata
+10029.0,1042.0,Aashirvaad Atta 10kg,34714.32,2024-05-22,shipped,Delhi
+10030.0,1058.0,OnePlus 11R,15794.41,04/06/2024,shipped,
+10031.0,1065.0,iPhone 14,32917.25,2024-09-15,shipped,Delhi
+10032.0,1024.0,MTR Sambhar Mix,18152.79,2024-15-35,delivered,Vadodara
+10033.0,1097.0,Non-existent Product,2675.43,2024-05-18,canceled,Lucknow
+,1056.0,Office Chair,24287.12,2024-01-21,refunded,Kolkata
+10035.0,1039.0,Fastrack Watch,782.36,07-03-2024,FINISHED,Hyderabad
+10036.0,1059.0,MacBook Air M2,,2024-11-27,,Chennai
+10037.0,1063.0,Office Chair,14663.89,2024-12-09,shipped,Surat
+10038.0,,Amul Gold Milk 1L,12262.17,2024-09-05,shipped,Pune
+10039.0,99999.0,Boat Bassheads 225,25461.22,2024-03-28,pending,Ahmedabad
+10040.0,1098.0,Aashirvaad Atta 10kg,0.0,06-26-2024,DONE,
+10041.0,1000.0,Leather Juttis,36329.94,2024-10-19,delivered,Chennai
+10042.0,1057.0,Fastrack Watch,-2473.2727892034295,2024-06-18,DONE FINISHED,Vadodara
+10043.0,1041.0,iPad Air,49040.65,2024-04-19,shipped,Jaipur
+10044.0,1099.0,Non-existent Product,20597.68,2024-06-24,delivered,Patna
+10045.0,1049.0,Wooden Study Table,,05/11/2024,delivered,Delhi
+10046.0,1016.0,MTR Sambhar Mix,48271.14,2024-06-28,pending,Vadodara
+10047.0,1012.0,MTR Sambhar Mix,45531.04,2024-01-24,canceled,Bhopal
+10048.0,1083.0,Dell XPS 15,3833.93,2024-15-35,,Ahmedabad
+10049.0,1043.0,Boat Bassheads 225,34665.96,2024-11-03,CMPLT,Patna
+10050.0,1005.0,Mivi Sunglasses,35964.0,08-28-2024,completed,
+,1079.0,OnePlus 11R,11815.04,2024-11-10,refunded,Bangalore
+10052.0,99999.0,Aashirvaad Atta 10kg,48919.05,2024-11-23,pending,Vadodara
+10053.0,1021.0,Office Chair,15043.36,2024-01-02,PROCESSING,Delhi
+10054.0,1037.0,Wooden Dhol,,2024-06-14,canceled,Jaipur
+10055.0,1067.0,Non-existent Product,20661.38,11-26-2024,canceled,Kolkata
+10056.0,1022.0,OnePlus 11R,-3086.50975575383,2024-15-35,DONE FINISHED,Jaipur
+10057.0,,Amul Gold Milk 1L,45650.17,2024-03-08,delivered,Ahmedabad
+10058.0,1058.0,Silk Kurta,33375.35,2024-08-10,canceled,Bangalore
+10059.0,1056.0,Wooden Dhol,49383.82,2024-05-21,shipped,Ahmedabad
+10060.0,1058.0,Leather Juttis,0.0,13/04/2024,,
+10061.0,1061.0,MacBook Air M2,11936.56,2024-10-12,DONE,Lucknow
+10062.0,1002.0,Wooden Study Table,19850.71,2024-01-19,completed,Surat
+10063.0,1036.0,Bean Bag,,2024-04-20,CMPLT,Jaipur
+10064.0,1081.0,iPad Air,31082.47,2024-15-35,canceled,Hyderabad
+10065.0,99999.0,Mivi Sunglasses,32352.4,05-26-2024,delivered,Delhi
+10066.0,1074.0,Non-existent Product,18306.58,2024-03-03,DONE,Nagpur
+10067.0,1095.0,Aashirvaad Atta 10kg,8864.44,2024-03-26,PROCESSING,Ahmedabad
+,1021.0,Silk Kurta,45711.04,2024-08-26,DONE,Nagpur
+10069.0,1014.0,Fortune Oil 1L,48148.38,2024-03-25,refunded,Patna
+10070.0,1071.0,Wooden Dhol,-542.4840902860582,07-01-2024,CMPLT,
+10071.0,1068.0,MacBook Air M2,22793.82,2024-11-24,DONE,Patna
+10072.0,1081.0,Wooden Dhol,,2024-15-35,,Hyderabad
+10073.0,1086.0,Cotton Saree,23626.7,2024-10-18,PROCESSING,Jaipur
+10074.0,1082.0,OnePlus 11R,31806.66,2024-08-23,DONE,Bhopal
+10075.0,1014.0,Dell XPS 15,2362.81,10/01/2024,delivered,Hyderabad
+10076.0,,MacBook Air M2,11816.52,2024-09-05,shipped,Vadodara
+10077.0,1047.0,Non-existent Product,33557.26,2024-12-23,DONE FINISHED,Chennai
+10078.0,99999.0,Aashirvaad Atta 10kg,32780.6,2024-08-20,shipped,Ahmedabad
+10079.0,1004.0,Office Chair,18589.44,2024-08-15,refunded,Indore
+10080.0,1012.0,Wooden Study Table,0.0,06-18-2024,PROCESSING,
+10081.0,1007.0,Basmati Rice 5kg,,2024-05-07,pending,Vadodara
+10082.0,1011.0,Wooden Study Table,10684.08,2024-11-20,completed,Delhi
+10083.0,1042.0,Cotton Saree,49442.16,2024-10-07,pending,Pune
+10084.0,1075.0,iPad Air,-4083.9596074931887,2024-04-11,FINISHED,Mumbai
+,1035.0,Dell XPS 15,49377.61,09-09-2024,canceled,Hyderabad
+10086.0,1084.0,iPhone 14,6676.98,2024-06-26,refunded,Nagpur
+10087.0,1002.0,Sony WH-1000XM5,13341.84,2024-03-24,shipped,Hyderabad
+10088.0,1095.0,Non-existent Product,3271.55,2024-15-35,delivered,Indore
+10089.0,1065.0,Noise Smart Band,5541.8,2024-09-08,completed,Lucknow
+10090.0,1058.0,Mivi Sunglasses,,02/01/2024,delivered,
+10091.0,99999.0,Basmati Rice 5kg,21371.05,2024-02-16,DONE FINISHED,Bangalore
+10092.0,1010.0,Brass Pooja Thali,30454.04,2024-02-05,DONE,Nagpur
+10093.0,1048.0,Boat Bassheads 225,26574.79,2024-08-17,shipped,Hyderabad
+10094.0,1089.0,MacBook Air M2,42654.36,2024-11-25,refunded,Bhopal
+10095.0,,Fortune Oil 1L,44415.74,07-11-2024,delivered,Patna
+10096.0,1053.0,Bookshelf,4844.78,2024-15-35,,Bhopal
+10097.0,1005.0,Wooden Study Table,12819.0,2024-03-22,delivered,Bangalore
+10098.0,1011.0,OnePlus 11R,-556.8274983480193,2024-02-24,CMPLT,Chennai
+10099.0,1071.0,Non-existent Product,,2024-01-19,PROCESSING,Hyderabad
+10100.0,1052.0,Wooden Dhol,0.0,11-25-2024,shipped,
+10101.0,1092.0,Samsung Galaxy S23,48423.09,2024-10-10,PROCESSING,Hyderabad
+,1073.0,MTR Sambhar Mix,10715.67,2024-11-16,refunded,Hyderabad
+10103.0,1044.0,Fastrack Watch,18441.3,2024-05-19,refunded,Bhopal
+10104.0,99999.0,Fastrack Watch,48729.88,2024-15-35,completed,Ahmedabad
+10105.0,1003.0,Sony WH-1000XM5,13736.19,11/05/2024,CMPLT,Mumbai
+10106.0,1023.0,Dell XPS 15,28359.42,2024-07-03,canceled,Mumbai
+10107.0,1011.0,Bookshelf,26571.09,2024-07-14,delivered,Nagpur
+10108.0,1005.0,Wooden Dhol,,2024-05-24,,Nagpur
+10109.0,1099.0,Noise Smart Band,29851.57,2024-01-05,canceled,Delhi
+10110.0,1086.0,Non-existent Product,4170.92,08-22-2024,shipped,
+10111.0,1062.0,Boat Bassheads 225,22158.0,2024-05-07,pending,Indore
+10112.0,1055.0,MacBook Air M2,-1487.9077033942017,2024-15-35,DONE FINISHED,Lucknow
+10113.0,1005.0,Cotton Saree,19823.64,2024-10-02,completed,Pune
+10114.0,,Leather Juttis,47271.67,2024-03-25,DONE,Lucknow
+10115.0,1041.0,MacBook Air M2,485.72,12-14-2024,canceled,Chennai
+10116.0,1048.0,Fastrack Watch,35213.2,2024-09-18,PROCESSING,Bangalore
+10117.0,99999.0,Basmati Rice 5kg,,2024-12-02,shipped,Mumbai
+10118.0,1058.0,OnePlus 11R,43119.29,2024-10-14,shipped,Bhopal
+,1037.0,MacBook Air M2,20311.11,2024-06-06,DONE FINISHED,Indore
+10120.0,1011.0,Aashirvaad Atta 10kg,0.0,08/02/2024,,
+10121.0,1055.0,Non-existent Product,29484.68,2024-09-03,shipped,Lucknow
+10122.0,1095.0,Brass Pooja Thali,11156.45,2024-03-03,pending,Pune
+10123.0,1099.0,Wooden Dhol,17619.88,2024-11-27,canceled,Jaipur
+10124.0,1013.0,Dell XPS 15,12872.81,2024-03-20,canceled,Bangalore
+10125.0,1022.0,Bean Bag,31434.64,08-25-2024,delivered,Nagpur
+10126.0,1005.0,Brass Pooja Thali,,2024-03-15,DONE,Surat
+10127.0,1056.0,Mivi Sunglasses,15210.74,2024-05-19,completed,Indore
+10128.0,1064.0,OnePlus 11R,15589.35,2024-15-35,delivered,Delhi
+10129.0,1007.0,Wooden Dhol,41601.66,2024-02-21,pending,Patna
+10130.0,99999.0,Fortune Oil 1L,29058.44,12-02-2024,delivered,
+10131.0,1073.0,Mivi Sunglasses,9493.15,2024-10-16,canceled,Delhi
+10132.0,1057.0,Non-existent Product,5264.74,2024-06-23,,Bangalore
+10133.0,,MTR Sambhar Mix,32341.74,2024-01-08,DONE FINISHED,Vadodara
+10134.0,1067.0,MTR Sambhar Mix,30529.29,2024-06-12,DONE,Patna
+10135.0,1052.0,Bean Bag,,22/06/2024,completed,Nagpur
+,1008.0,Brass Pooja Thali,4815.85,2024-15-35,shipped,Lucknow
+10137.0,1032.0,Bookshelf,42593.16,2024-10-28,canceled,Nagpur
+10138.0,1010.0,Noise Smart Band,33214.24,2024-06-10,shipped,Chennai
+10139.0,1076.0,Office Chair,46906.31,2024-05-18,shipped,Nagpur
+10140.0,1016.0,Wooden Study Table,-3543.871273561559,12-22-2024,DONE,
+10141.0,1082.0,Wooden Study Table,21227.98,2024-06-01,PROCESSING,Lucknow
+10142.0,1023.0,iPad Air,17152.44,2024-08-07,refunded,Chennai
+10143.0,99999.0,Non-existent Product,7831.76,2024-05-28,pending,Delhi
+10144.0,1084.0,Brass Pooja Thali,,2024-15-35,,Chennai
+10145.0,1076.0,Basmati Rice 5kg,7797.21,03-27-2024,canceled,Vadodara
+10146.0,1005.0,Aashirvaad Atta 10kg,18278.54,2024-12-08,delivered,Lucknow
+10147.0,1096.0,Bookshelf,39211.64,2024-04-18,FINISHED,Lucknow
+10148.0,1005.0,iPad Air,18455.26,2024-10-15,delivered,Lucknow
+10149.0,1099.0,Basmati Rice 5kg,25195.04,2024-07-06,refunded,Chennai
+10150.0,1032.0,Samsung Galaxy S23,32094.83,18/06/2024,pending,
+10151.0,1091.0,MTR Sambhar Mix,42573.19,2024-05-03,canceled,Ahmedabad
+10152.0,,Fortune Oil 1L,45274.78,2024-15-35,canceled,Bhopal
+,1011.0,Cotton Saree,,2024-08-12,completed,Bhopal
+10154.0,1006.0,Non-existent Product,-2042.6244308042142,2024-06-08,DONE FINISHED,Bangalore
+10155.0,1047.0,Cotton Saree,1506.56,02-27-2024,PROCESSING,Chennai
+10156.0,99999.0,Dell XPS 15,2011.33,2024-08-23,,Chennai
+10157.0,1097.0,Office Chair,23508.6,2024-10-01,pending,Mumbai
+10158.0,1032.0,iPad Air,41764.66,2024-09-24,shipped,Hyderabad
+10159.0,1099.0,Leather Juttis,11958.25,2024-02-02,refunded,Bhopal
+,,,,,,

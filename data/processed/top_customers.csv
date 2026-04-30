@@ -1,0 +1,11 @@
+customer_id,name,region,total_spend,churned
+1011.0,Neha Reddy,East,80508.61,False
+1005.0,Vihaan Patel,West,74377.61434219293,False
+1024.0,Sanya Reddy,Unknown,48407.78,True
+1021.0,Diya Rao,Central,45711.04,True
+1056.0,Pranav Joshi,Central - Indore,35901.62,True
+1082.0,Ayaan Singh,North,31806.66,True
+1067.0,Swati Choudhary,South,30529.29,True
+1010.0,Shaurya Kumar,West,30454.04,True
+1052.0,Kabir Patel,South,28805.505,True
+1064.0,Pranav Nair,South - Coimbatore,24740.38,True

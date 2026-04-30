@@ -1,0 +1,28 @@
+product_id,product_name,category,unit_price
+1001,iPhone 14,Electronics,79900.0
+1002,Samsung Galaxy S23,Electronics,74999.0
+1003,OnePlus 11R,Electronics,39999.0
+1004,MacBook Air M2,Electronics,119900.0
+1005,Dell XPS 15,Electronics,165000.0
+1006,Sony WH-1000XM5,Electronics,29990.0
+1007,iPad Air,Electronics,59900.0
+2001,Cotton Saree,Traditional,2500.0
+2002,Silk Kurta,Traditional,3500.0
+2003,Leather Juttis,Footwear,1200.0
+2004,Brass Pooja Thali,Home Decor,450.0
+2005,Wooden Dhol,Musical,3200.0
+3001,Basmati Rice 5kg,Grocery,450.0
+3002,Aashirvaad Atta 10kg,Grocery,380.0
+3003,Fortune Oil 1L,Grocery,115.0
+3004,Amul Gold Milk 1L,Dairy,64.0
+3005,MTR Sambhar Mix,Ready Food,85.0
+4001,Fastrack Watch,Accessories,2995.0
+4002,Noise Smart Band,Accessories,1999.0
+4003,Boat Bassheads 225,Accessories,1099.0
+4004,Mivi Sunglasses,Fashion,899.0
+5001,Wooden Study Table,Furniture,8500.0
+5002,Office Chair,Furniture,4500.0
+5003,Bookshelf,Furniture,7200.0
+5004,Bean Bag,Furniture,2200.0
+9999,,Invalid,
+9998,   ,   ,-100.0

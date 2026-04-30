@@ -1,0 +1,13 @@
+region,number_of_customers,number_of_orders,total_revenue,avg_revenue_per_customer
+Central,8,14,57647.6,7205.95
+Central - Indore,1,4,35901.62,35901.62
+Central - Nagpur,1,1,0.0,0.0
+East,11,19,103302.43,9391.13
+North,10,26,86570.44,8657.044
+South,14,25,84971.895,6069.421071428572
+South - Bangalore,1,4,0.0,0.0
+South - Coimbatore,1,2,24740.38,24740.38
+Unknown,7,13,48407.78,6915.397142857143
+West,13,28,101688.62046893939,7822.201574533799
+West - Pune,1,1,23548.63,23548.63
+West - Surat,1,2,-3543.871273561559,-3543.871273561559
