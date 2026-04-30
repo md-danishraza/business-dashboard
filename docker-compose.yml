@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # Bind-mounts the local data folder into the container
+      # This allows the API to read the CSVs without copying them into the image
+      - ./data:/app/data
+    restart: unless-stopped
